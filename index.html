@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Pavan Suresh — Biology researcher and computational scientist specializing in gene editing, CRISPR, protein biochemistry, and machine learning in bioinformatics.">
+  <title>Pavan Suresh — Biology Research Portfolio</title>
+  <link rel="stylesheet" href="index.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧬</text></svg>">
+</head>
+<body>
+
+  <canvas id="mol-canvas"></canvas>
+
+  <!-- Navigation -->
+  <nav class="nav" id="nav">
+    <a href="#hero" class="nav-brand">
+      <div class="nav-helix">
+        <svg viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M8 4C8 4 12 8 14 14C16 20 20 24 20 24" stroke="#4ade80" stroke-width="1.5" stroke-linecap="round"/>
+          <path d="M20 4C20 4 16 8 14 14C12 20 8 24 8 24" stroke="#60a5fa" stroke-width="1.5" stroke-linecap="round"/>
+          <line x1="9.5" y1="7" x2="18.5" y2="7" stroke="#475569" stroke-width="0.8" stroke-dasharray="1 2"/>
+          <line x1="10" y1="11" x2="18" y2="11" stroke="#475569" stroke-width="0.8" stroke-dasharray="1 2"/>
+          <line x1="11" y1="15" x2="17" y2="15" stroke="#475569" stroke-width="0.8" stroke-dasharray="1 2"/>
+          <line x1="10" y1="19" x2="18" y2="19" stroke="#475569" stroke-width="0.8" stroke-dasharray="1 2"/>
+        </svg>
+      </div>
+      Pavan Suresh
+    </a>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="#about">About</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#activities">Activities</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero container" id="hero">
+    <div class="hero-inner">
+      <div class="hero-text">
+        <h1>Gene Editing,<br>Protein Engineering<br>& <em>Computational Biology</em></h1>
+        <p class="hero-description">
+          I'm Pavan Suresh — a student researcher building machine learning models for drug discovery, engineering CRISPR constructs, and simulating molecular dynamics to understand disease at the protein level.
+        </p>
+        <div class="hero-links">
+          <a href="#projects" class="hero-btn primary">View Research</a>
+          <a href="https://github.com/Pavan-Suresh-coder" target="_blank" rel="noopener" class="hero-btn ghost">GitHub ↗</a>
+          <a href="https://medium.com/@pavan00909" target="_blank" rel="noopener" class="hero-btn ghost">Medium ↗</a>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="cell-illustration">
+          <div class="cell-membrane">
+            <div class="nucleus">
+              <div class="nucleolus"></div>
+            </div>
+            <div class="organelle"></div>
+            <div class="organelle"></div>
+            <div class="organelle"></div>
+            <div class="organelle"></div>
+          </div>
+          <span class="cell-label l-membrane">Membrane</span>
+          <span class="cell-label l-nucleus">Nucleus</span>
+          <span class="cell-label l-organelle">Mitochondria</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="about-content">
+        <div class="about-text reveal">
+          <div class="section-eyebrow"><span class="bio-dot"></span> About</div>
+          <h2 class="section-heading">Driven by curiosity,<br>guided by the scientific method</h2>
+          <p>
+            I'm a student at <strong>Corpus Christi Catholic Secondary School</strong> in Burlington, Ontario, and a member of <strong>The Knowledge Society (TKS)</strong>, where I focus on Gene Editing, Protein Biochemistry, and Coding.
+          </p>
+          <p>
+            My work sits at the intersection of biology and computation — from engineering CRISPR-Cas13 lentiviral constructs on Benchling to training ~50M parameter transformer models on antibody sequences. I believe the future of medicine is computational, and I want to be part of building it.
+          </p>
+          <p>
+            Outside the lab, I compete in chess at the national level, cycle hundreds of kilometers annually for cancer research at SickKids, and volunteer at Joseph Brant Hospital.
+          </p>
+        </div>
+        <div class="about-side reveal reveal-d2">
+          <div class="headshot-wrapper">
+            <img src="headshot.png" alt="Pavan Suresh" class="headshot-img">
+            <div class="headshot-ring"></div>
+          </div>
+          <div class="metrics-row">
+            <div class="metric">
+              <div class="metric-value">8<span class="unit">+</span></div>
+              <div class="metric-label">Research Projects</div>
+            </div>
+            <div class="metric">
+              <div class="metric-value">3</div>
+              <div class="metric-label">Conference Talks</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section class="section" id="projects">
+    <div class="container">
+      <div class="section-eyebrow reveal"><span class="bio-dot"></span> Research & Projects</div>
+      <h2 class="section-heading reveal">Selected Work</h2>
+      <p class="section-description reveal">From CRISPR constructs to deep learning pipelines — research spanning gene therapy, drug discovery, climate science, and engineering.</p>
+
+      <div class="project-filters reveal">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="bio">Biology</button>
+        <button class="filter-btn" data-filter="ai">AI / ML</button>
+        <button class="filter-btn" data-filter="eng">Engineering</button>
+      </div>
+
+      <div class="projects-list">
+
+        <!-- 1 -->
+        <div class="project reveal" data-category="bio ai">
+          <div class="project-num"><span>01</span></div>
+          <div class="project-body">
+            <h3>Cancer Tumour Therapy — ML Model for pVHL Hypothesis</h3>
+            <p>Researched gene-editing therapies as an alternative to chemotherapy. Built an enhanced pVHL replacement protein using CRISPR-Cas13 and validated with Molecular Dynamics simulations in PyTorch and Biopython. Presented at the Enviro GEO Conference.</p>
+            <div class="project-tags">
+              <span class="tag tag-green">CRISPR-Cas13</span>
+              <span class="tag tag-blue">PyTorch</span>
+              <span class="tag tag-pink">MD Simulation</span>
+              <span class="tag tag-amber">Biopython</span>
+            </div>
+          </div>
+          <div class="project-actions">
+            <a href="https://docs.google.com/presentation/d/1LCbX9cln7V7kwgvQKofBbI3NjnzVB6xg5UOKMoQk2Q8/edit?usp=sharing" target="_blank" rel="noopener" class="project-link">Slides ↗</a>
+            <a href="https://github.com/Pavan-Suresh-coder" target="_blank" rel="noopener" class="project-link">Code ↗</a>
+          </div>
+        </div>
+
+        <!-- 2 -->
+        <div class="project reveal" data-category="bio ai">
+          <div class="project-num"><span>02</span></div>
+          <div class="project-body">
+            <h3>Antibiotic & Drug Resistance — Antibody Encoder</h3>
+            <p>Trained an AI model on billions of human antibody sequences to identify safe drug candidates against Acinetobacter baumannii. Built a scoring system for therapeutic viability and implemented a ~50M parameter transformer protein language model with masked language modeling and CDR-region tokenization.</p>
+            <div class="project-tags">
+              <span class="tag tag-green">Antibodies</span>
+              <span class="tag tag-blue">Transformer</span>
+              <span class="tag tag-pink">Masked LM</span>
+              <span class="tag tag-amber">Drug Discovery</span>
+            </div>
+          </div>
+          <div class="project-actions">
+            <a href="https://github.com/Pavan-Suresh-coder" target="_blank" rel="noopener" class="project-link">Code ↗</a>
+          </div>
+        </div>
+
+        <!-- 3 -->
+        <div class="project reveal" data-category="bio ai">
+          <div class="project-num"><span>03</span></div>
+          <div class="project-body">
+            <h3>RNA Editing — CRISPR-Cas13 VHL mRNA Replacement</h3>
+            <p>Engineered a 3,572 bp VHL-targeting CRISPR-Cas13 lentiviral construct on Benchling. Developed a multi-model deep learning pipeline (1D-CNN, dual-branch CNN, Gibbs free energy simulator) to predict Cas13 spacer binding. Built a Transformer-based RNA accessibility encoder trained on 5,537+ RNA structures. Conducted transcriptome-wide off-target safety scan via NCBI BLAST.</p>
+            <div class="project-tags">
+              <span class="tag tag-green">CRISPR-Cas13</span>
+              <span class="tag tag-blue">Deep Learning</span>
+              <span class="tag tag-pink">RNA Structures</span>
+              <span class="tag tag-amber">NCBI BLAST</span>
+            </div>
+          </div>
+          <div class="project-actions">
+            <a href="https://github.com/Pavan-Suresh-coder" target="_blank" rel="noopener" class="project-link">Code ↗</a>
+          </div>
+        </div>
+
+        <!-- 4 -->
+        <div class="project reveal" data-category="bio">
+          <div class="project-num"><span>04</span></div>
+          <div class="project-body">
+            <h3>DNA Editing — Gene Editing with BRCA2</h3>
+            <p>Explored DNA motifs in breast cancer genes and used CRISPR-Cas9 on Benchling to edit cancer-causing mutations. Presented as a Spotlight Presenter at TKS Demo Day (chosen from 200+ people), speaking to an audience of 300.</p>
+            <div class="project-tags">
+              <span class="tag tag-green">CRISPR-Cas9</span>
+              <span class="tag tag-blue">BRCA2</span>
+              <span class="tag tag-pink">Benchling</span>
+            </div>
+          </div>
+          <div class="project-actions">
+            <a href="https://docs.google.com/presentation/d/1oeBjvtLstVvhK31kV6RPRQxGMcpVmzf46CAupEHhiG8/edit?usp=sharing" target="_blank" rel="noopener" class="project-link">Slides ↗</a>
+          </div>
+        </div>
+
+        <!-- 5 -->
+        <div class="project reveal" data-category="eng">
+          <div class="project-num"><span>05</span></div>
+          <div class="project-body">
+            <h3>NanoClaw — Raspberry Pi Robotics Interface</h3>
+            <p>Built NanoClaw at a TKS Hackathon — a scaled-down version of OpenClaw running on a Raspberry Pi, making robotic claw technology accessible without expensive hardware or deep technical expertise.</p>
+            <div class="project-tags">
+              <span class="tag tag-green">Raspberry Pi</span>
+              <span class="tag tag-blue">Robotics</span>
+              <span class="tag tag-amber">OpenClaw</span>
+            </div>
+          </div>
+          <div class="project-actions">
+            <a href="https://docs.google.com/presentation/d/1c3z8VyOWDYeQGdAznLzI0naR3EuzVwfrDY7X1Zizgjc/edit?usp=sharing" target="_blank" rel="noopener" class="project-link">Slides ↗</a>
+          </div>
+        </div>
+
+        <!-- 6 -->
+        <div class="project reveal" data-category="ai eng">
+          <div class="project-num"><span>06</span></div>
+          <div class="project-body">
+            <h3>AI Data Centers — TKS Microsoft Challenge</h3>
+            <p>Designed an energy-efficient AI training model during a one-week Microsoft sprint. Built a more efficient training approach that reduced energy loss, placing Top 3 in the Microsoft Challenge.</p>
+            <div class="project-tags">
+              <span class="tag tag-blue">Energy Efficiency</span>
+              <span class="tag tag-pink">Microsoft</span>
+              <span class="tag tag-amber">Top 3</span>
+            </div>
+          </div>
+          <div class="project-actions">
+            <a href="https://docs.google.com/presentation/d/1hfLGt27XsKXX1ZvOixzW-wPB8UyNqA5FU_1yjGj3woQ/edit?usp=sharing" target="_blank" rel="noopener" class="project-link">Slides ↗</a>
+          </div>
+        </div>
+
+        <!-- 7 -->
+        <div class="project reveal" data-category="ai">
+          <div class="project-num"><span>07</span></div>
+          <div class="project-body">
+            <h3>South Sudan Climate — Environmental ML Model</h3>
+            <p>Analyzed South Sudan's climate (2011–present) including soil quality, rainfall, and carbon emissions. Built a machine learning model using Matplotlib to predict cattle grazing patterns. Top 10 at TKS Global UN Challenge with NDVI and NDWI analysis.</p>
+            <div class="project-tags">
+              <span class="tag tag-green">Matplotlib</span>
+              <span class="tag tag-blue">Climate Science</span>
+              <span class="tag tag-amber">UN Challenge</span>
+            </div>
+          </div>
+          <div class="project-actions">
+            <a href="https://github.com/Pavan-Suresh-coder" target="_blank" rel="noopener" class="project-link">Code ↗</a>
+          </div>
+        </div>
+
+        <!-- 8 -->
+        <div class="project reveal" data-category="eng">
+          <div class="project-num"><span>08</span></div>
+          <div class="project-body">
+            <h3>Specialized Trigonometry Calculator</h3>
+            <p>Built a Java-based trigonometry calculator for high school students (grades 7–12) with robust input validation and user-friendly design using Java's Scanner and Math classes.</p>
+            <div class="project-tags">
+              <span class="tag tag-blue">Java</span>
+              <span class="tag tag-amber">Education</span>
+            </div>
+          </div>
+          <div class="project-actions">
+            <a href="https://github.com/Pavan-Suresh-coder" target="_blank" rel="noopener" class="project-link">Code ↗</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section class="section" id="skills">
+    <div class="container">
+      <div class="section-eyebrow reveal"><span class="bio-dot"></span> Competencies</div>
+      <h2 class="section-heading reveal">Technical Skills</h2>
+      <p class="section-description reveal">Spanning wet lab biology, computational methods, and software engineering.</p>
+
+      <div class="skills-grid">
+        <div class="skill-group reveal">
+          <div class="skill-group-head">
+            <div class="skill-group-icon bio-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#4ade80" stroke-width="1.5"><path d="M12 2v20M9 5c0 0 3 3 3 7s-3 7-3 7M15 5c0 0-3 3-3 7s3 7 3 7"/><line x1="9" y1="8" x2="15" y2="8" stroke-dasharray="2 2"/><line x1="9" y1="12" x2="15" y2="12" stroke-dasharray="2 2"/><line x1="9" y1="16" x2="15" y2="16" stroke-dasharray="2 2"/></svg>
+            </div>
+            <h3>Biology & Wet Lab</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">Gene Editing</span>
+            <span class="skill-tag">Protein Biochemistry</span>
+            <span class="skill-tag">CRISPR-Cas9</span>
+            <span class="skill-tag">CRISPR-Cas13</span>
+            <span class="skill-tag">Benchling</span>
+            <span class="skill-tag">Western Blotting</span>
+            <span class="skill-tag">Chromatography</span>
+            <span class="skill-tag">DNA Extraction</span>
+          </div>
+        </div>
+
+        <div class="skill-group reveal reveal-d1">
+          <div class="skill-group-head">
+            <div class="skill-group-icon comp-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#60a5fa" stroke-width="1.5"><circle cx="12" cy="12" r="3"/><circle cx="12" cy="12" r="8" stroke-dasharray="3 3"/><line x1="12" y1="1" x2="12" y2="4"/><line x1="12" y1="20" x2="12" y2="23"/><line x1="1" y1="12" x2="4" y2="12"/><line x1="20" y1="12" x2="23" y2="12"/></svg>
+            </div>
+            <h3>Computational Biology</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">In Silico Modeling</span>
+            <span class="skill-tag">Molecular Dynamics</span>
+            <span class="skill-tag">Biopython</span>
+            <span class="skill-tag">NCBI BLAST</span>
+            <span class="skill-tag">RNA Analysis</span>
+            <span class="skill-tag">Sequence Alignment</span>
+          </div>
+        </div>
+
+        <div class="skill-group reveal reveal-d2">
+          <div class="skill-group-head">
+            <div class="skill-group-icon ml-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#f472b6" stroke-width="1.5"><circle cx="6" cy="6" r="2"/><circle cx="18" cy="6" r="2"/><circle cx="6" cy="18" r="2"/><circle cx="18" cy="18" r="2"/><circle cx="12" cy="12" r="2.5"/><line x1="7.5" y1="7.5" x2="10" y2="10"/><line x1="16.5" y1="7.5" x2="14" y2="10"/><line x1="7.5" y1="16.5" x2="10" y2="14"/><line x1="16.5" y1="16.5" x2="14" y2="14"/></svg>
+            </div>
+            <h3>Machine Learning & AI</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">PyTorch</span>
+            <span class="skill-tag">Transformers</span>
+            <span class="skill-tag">CNN Architectures</span>
+            <span class="skill-tag">Masked Language Modeling</span>
+            <span class="skill-tag">Matplotlib</span>
+            <span class="skill-tag">Curriculum Learning</span>
+          </div>
+        </div>
+
+        <div class="skill-group reveal reveal-d3">
+          <div class="skill-group-head">
+            <div class="skill-group-icon code-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fbbf24" stroke-width="1.5"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/><line x1="14" y1="4" x2="10" y2="20"/></svg>
+            </div>
+            <h3>Programming & Tools</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">Python</span>
+            <span class="skill-tag">Java</span>
+            <span class="skill-tag">GitHub</span>
+            <span class="skill-tag">Raspberry Pi</span>
+            <span class="skill-tag">Arduino</span>
+            <span class="skill-tag">Soldering</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Activities -->
+  <section class="section" id="activities">
+    <div class="container">
+      <div class="section-eyebrow reveal"><span class="bio-dot"></span> Beyond the Lab</div>
+      <h2 class="section-heading reveal">Activities & Impact</h2>
+      <p class="section-description reveal">Chess, cycling, volunteering, and writing — the pursuits that complement my research.</p>
+
+      <div class="timeline">
+
+        <div class="timeline-item reveal">
+          <div class="timeline-card">
+            <h3>Competitive Chess</h3>
+            <p>Top 30 in the Canadian Youth Championship. Regular top-10 placements at Excelsior Chess Club. Organize charity tournaments to fundraise for cancer research.</p>
+            <span class="timeline-badge badge-green">Competitive Player</span>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-card">
+            <h3>Great Cycle Challenge</h3>
+            <p>Since 2020, cycling 500+ km every year to raise money for cancer research at SickKids Foundation. Six years of grit, determination, and focus.</p>
+            <a href="https://greatcyclechallenge.ca/Riders/PavanSuresh" target="_blank" rel="noopener" class="timeline-badge badge-blue" style="text-decoration:none">View Dashboard ↗</a>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-card">
+            <h3>Joseph Brant Hospital — Volunteer</h3>
+            <p>Front desk assistant for over a year, helping the elderly and patients in need. Working across departments to provide support.</p>
+            <span class="timeline-badge badge-green">1+ Year</span>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-card">
+            <h3>Research Writing</h3>
+            <p>Published 2 research articles on Medium about Von-Hippel Lindau (VHL) — molecular pathophysiology and enhanced protein engineering hypotheses.</p>
+            <a href="https://medium.com/@pavan00909" target="_blank" rel="noopener" class="timeline-badge badge-blue" style="text-decoration:none">Read on Medium ↗</a>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-card">
+            <h3>STEM Club & McMaster Summer Camp</h3>
+            <p>Hands-on experiments: DNA extraction, titrations, Western Blotting, Chromatography. Built an Arduino-powered scaled greenhouse at McMaster.</p>
+            <a href="https://docs.google.com/document/d/1An6h014m5YCViOOmWurQIaGC-5fU1qaY75uvSdirsOo/edit?usp=sharing" target="_blank" rel="noopener" class="timeline-badge badge-blue" style="text-decoration:none">Lab Report ↗</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section contact-section" id="contact">
+    <div class="container">
+      <div class="section-eyebrow reveal"><span class="bio-dot"></span> Contact</div>
+      <h2 class="section-heading reveal">Let's Connect</h2>
+      <p class="section-description reveal">Interested in biology research, computational projects, or just want to talk science?</p>
+
+      <div class="contact-cards">
+        <a href="mailto:pavan00909@gmail.com" class="contact-card reveal">
+          <svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><polyline points="22,4 12,13 2,4"/></svg>
+          <span class="label">Email</span>
+          <span class="detail">pavan00909@gmail.com</span>
+        </a>
+        <a href="http://www.linkedin.com/in/pavan-suresh-55257a335" target="_blank" rel="noopener" class="contact-card reveal reveal-d1">
+          <svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+          <span class="label">LinkedIn</span>
+          <span class="detail">Pavan Suresh</span>
+        </a>
+        <a href="https://github.com/Pavan-Suresh-coder" target="_blank" rel="noopener" class="contact-card reveal reveal-d2">
+          <svg viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+          <span class="label">GitHub</span>
+          <span class="detail">Pavan-Suresh-coder</span>
+        </a>
+        <a href="https://medium.com/@pavan00909" target="_blank" rel="noopener" class="contact-card reveal reveal-d3">
+          <svg viewBox="0 0 24 24"><path d="M4 4h16v16H4z" stroke-linejoin="round"/><path d="M8 8h2v8H8zM14 8h2v8h-2z"/></svg>
+          <span class="label">Medium</span>
+          <span class="detail">@pavan00909</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>© 2026 Pavan Suresh</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
